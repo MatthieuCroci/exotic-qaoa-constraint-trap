@@ -1,0 +1,74 @@
+{
+  "instance": "irregular6",
+  "optima": {
+    "best_unconstrained_cut": 8,
+    "best_constrained_cut": 7,
+    "unconstrained_examples": [
+      "010100",
+      "101011"
+    ],
+    "constrained_examples": [
+      "110100",
+      "011100",
+      "101010",
+      "010110"
+    ],
+    "unconstrained_often_infeasible": true
+  },
+  "results": [
+    {
+      "method": "vanilla_x_qaoa",
+      "lambda": 0.0,
+      "feasibility": 0.6428136392618373,
+      "expected_cut_all": 4.782158250991024,
+      "expected_cut_feasible_mass": 2.8574269313823764,
+      "conditional_cut_if_feasible": 4.445187153563897,
+      "approx_ratio_vs_constrained_opt": 0.4082038473403395
+    },
+    {
+      "method": "soft_penalty_x_qaoa",
+      "lambda": 0.5,
+      "feasibility": 0.6738191706658744,
+      "expected_cut_all": 4.801236287900938,
+      "expected_cut_feasible_mass": 3.0092555366800093,
+      "conditional_cut_if_feasible": 4.465969013179359,
+      "approx_ratio_vs_constrained_opt": 0.4298936480971442
+    },
+    {
+      "method": "soft_penalty_x_qaoa",
+      "lambda": 2.0,
+      "feasibility": 0.6698868869416221,
+      "expected_cut_all": 4.828457747220764,
+      "expected_cut_feasible_mass": 2.9806020596132488,
+      "conditional_cut_if_feasible": 4.449410964321498,
+      "approx_ratio_vs_constrained_opt": 0.4258002942304641
+    },
+    {
+      "method": "soft_penalty_x_qaoa",
+      "lambda": 8.0,
+      "feasibility": 0.6833307629992653,
+      "expected_cut_all": 5.785261189800245,
+      "expected_cut_feasible_mass": 4.230067576391651,
+      "conditional_cut_if_feasible": 6.190366079561676,
+      "approx_ratio_vs_constrained_opt": 0.6042953680559501
+    },
+    {
+      "method": "soft_penalty_x_qaoa",
+      "lambda": 20.0,
+      "feasibility": 0.6748125049277527,
+      "expected_cut_all": 6.371226016074561,
+      "expected_cut_feasible_mass": 4.36236359599865,
+      "conditional_cut_if_feasible": 6.464556545918924,
+      "approx_ratio_vs_constrained_opt": 0.6231947994283785
+    },
+    {
+      "method": "xy_mixer_qaoa",
+      "lambda": null,
+      "feasibility": 1.0000000000000016,
+      "expected_cut_all": 6.479463186024372,
+      "expected_cut_feasible_mass": 6.479463186024372,
+      "conditional_cut_if_feasible": 6.479463186024362,
+      "approx_ratio_vs_constrained_opt": 0.9256375980034817
+    }
+  ]
+}
